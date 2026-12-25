@@ -1,0 +1,28 @@
+# --- Dados pesados (não vão para o GitHub; ficam no OneDrive / Kaggle) ---
+1 - Arquivos para ciração do dataset/
+2 - Dataset \[YOLO\]/Dataset_para_YOLO/
+# planilha e apresentações internas (modelo corporativo e nome da empresa nos metadados)
+0 - Documentos/
+data/*
+!data/**/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# --- Vídeos / fotos cruas ---
+*.mov
+*.mp4
+*.dng
+
+# --- Treino ---
+runs/
+wandb/
+*.pt
+!models/*.pt
+models/*/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

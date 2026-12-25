@@ -1,0 +1,7 @@
+# Uso local (inferência e ferramentas). O treino roda no Kaggle (GPU).
+ultralytics        # YOLO (treino + inferência)
+opencv-python      # leitura de imagem, homografia, desenho do resultado
+numpy
+pillow
+pyyaml
+requests           # bot do Telegram

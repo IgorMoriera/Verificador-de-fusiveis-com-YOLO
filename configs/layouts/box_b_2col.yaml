@@ -1,0 +1,9 @@
+name: box_b_2col          # caixa pequena, 2 colunas
+seed: 2
+columns: [12, 12]
+slot_w: 96
+slot_h: 36
+pitch_x: 150
+pitch_y: 46
+stagger: 0.0
+empty_prob: [0.0, 0.15]

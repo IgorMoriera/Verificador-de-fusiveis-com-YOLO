@@ -1,0 +1,13 @@
+# Padrão (golden) da caixa A: o que deve estar em cada slot, de cima para baixo, lido à mão na foto IMG_2490.
+# Colunas c0..c3 = da esquerda para a direita na foto. Fonte da verdade da configuração correta.
+# Observação: as 16 fotos reais mostram esta MESMA configuração (a conferência por cor entre fotos aponta
+# qualquer slot diferente; ver docs/02-pre-rotulacao.md).
+c0: [fuse_7_5A, fuse_5A, fuse_5A, fuse_10A, fuse_10A, fuse_25A, fuse_10A, fuse_7_5A,
+     fuse_5A, fuse_7_5A, fuse_10A, fuse_20A, fuse_25A, fuse_5A, fuse_25A, fuse_5A,
+     fuse_10A, fuse_25A, fuse_25A, fuse_25A, fuse_20A, fuse_10A]
+c1: [fuse_7_5A, fuse_7_5A, fuse_7_5A, fuse_5A, fuse_10A, fuse_10A, fuse_15A, empty_slot,
+     empty_slot, fuse_15A, fuse_10A, fuse_15A, fuse_15A, fuse_25A, fuse_5A, fuse_25A]
+c2: [empty_slot, fuse_7_5A, fuse_10A, fuse_7_5A, fuse_10A, fuse_20A, fuse_5A, fuse_5A,
+     fuse_10A, fuse_15A, fuse_5A, fuse_7_5A, fuse_5A, fuse_7_5A, fuse_5A]
+c3: [empty_slot, empty_slot, empty_slot, empty_slot, empty_slot, empty_slot, empty_slot, empty_slot,
+     empty_slot, empty_slot, empty_slot, empty_slot, empty_slot, empty_slot, fuse_25A, fuse_10A]

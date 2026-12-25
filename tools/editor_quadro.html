@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor de quadro de fusíveis</title>
+<style>
+  body { font: 15px system-ui, sans-serif; margin: 20px; background: #f4f4f2; color: #111; }
+  .barra { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+  button, input, label.abrir { font: inherit; padding: 6px 12px; border: 1px solid #999; border-radius: 6px; background: #fff; cursor: pointer; }
+  input { cursor: text; }
+  .paleta button[aria-pressed="true"] { outline: 3px solid #111; outline-offset: 1px; }
+  #quadro { display: flex; gap: 14px; background: #1b1b1b; padding: 16px; border-radius: 10px; width: max-content; align-items: flex-start; }
+  .coluna { display: flex; flex-direction: column; gap: 5px; align-items: center; }
+  .slot { width: 92px; height: 30px; border-radius: 4px; font-weight: 700; border: 2px solid #555; }
+  .coluna small { color: #ccc; }
+  .coluna .mais button { padding: 2px 10px; }
+</style>
+</head>
+<body>
+<h1>Quadro virtual do veículo</h1>
+<p>Escolha um fusível na paleta e clique nos slots. Salve o arquivo em <code>configs/golden/</code>.</p>
+<div class="barra">
+  <label>Veículo <input id="nome" value="veiculo_1"></label>
+  <button id="menos">− coluna</button>
+  <button id="mais">+ coluna</button>
+  <label class="abrir">Abrir arquivo <input id="abrir" type="file" accept=".yaml,.yml" hidden></label>
+  <button id="salvar">Salvar arquivo</button>
+</div>
+<div class="barra paleta" id="paleta"></div>
+<p id="resumo" aria-live="polite"></p>
+<div id="quadro"></div>
+<script>
+// mesma ordem e nomes de configs/classes.txt (src/fusecheck/test_bot.py confere)
+const CLASSES = {
+  fuse_5A: ["5A", "#b9946b", "#111"], fuse_7_5A: ["7,5A", "#7a3b2e", "#fff"], fuse_10A: ["10A", "#c4161c", "#fff"],
+  fuse_15A: ["15A", "#2062c9", "#fff"], fuse_20A: ["20A", "#f2d200", "#111"], fuse_25A: ["25A", "#eee8d5", "#111"],
+  fuse_30A: ["30A", "#168a46", "#fff"], empty_slot: ["vazio", "#111111", "#999"]
+};
+let colunas = [Array(10).fill("empty_slot"), Array(10).fill("empty_slot")];
+let escolhido = "fuse_5A", alterado = false;
+const $ = id => document.getElementById(id);
+
+function botao(texto, aoClicar) {
+  const b = document.createElement("button");
+  b.type = "button"; b.textContent = texto; b.onclick = aoClicar;
+  return b;
+}
+function pintar(el, classe) {
+  el.style.background = CLASSES[classe][1];
+  el.style.color = CLASSES[classe][2];
+}
+function desenhar() {
+  $("paleta").replaceChildren(...Object.keys(CLASSES).map(c => {
+    const b = botao(CLASSES[c][0], () => { escolhido = c; desenhar(); });
+    pintar(b, c); b.setAttribute("aria-pressed", c === escolhido);
+    return b;
+  }));
+  $("quadro").replaceChildren(...colunas.map((col, i) => {
+    const div = document.createElement("div"); div.className = "coluna";
+    const titulo = document.createElement("small"); titulo.textContent = `coluna ${i + 1} (${col.length})`;
+    const slots = col.map((classe, r) => {
+      const b = botao(CLASSES[classe][0], () => { col[r] = escolhido; alterado = true; desenhar(); });
+      b.className = "slot"; pintar(b, classe);
+      b.setAttribute("aria-label", `coluna ${i + 1}, posição ${r + 1}: ${CLASSES[classe][0]}`);
+      return b;
+    });
+    const mais = document.createElement("div"); mais.className = "mais";
+    mais.append(botao("−", () => { if (col.length > 1) { col.pop(); alterado = true; desenhar(); } }),
+                botao("+", () => { col.push("empty_slot"); alterado = true; desenhar(); }));
+    div.append(titulo, ...slots, mais);
+    return div;
+  }));
+  const todos = colunas.flat();
+  $("resumo").textContent = `${colunas.length} colunas, ${todos.length} posições, ${todos.filter(c => c !== "empty_slot").length} fusíveis`;
+}
+function paraTexto() {
+  return colunas.map((col, i) => `c${i}: [${col.join(", ")}]`).join("\n") + "\n";
+}
+function deTexto(texto) {
+  const limpo = texto.replace(/#.*$/gm, "");
+  const achadas = [...limpo.matchAll(/c(\d+)\s*:\s*\[([^\]]*)\]/g)].sort((a, b) => a[1] - b[1])
+    .map(m => m[2].split(",").map(s => s.trim()).filter(Boolean));
+  if (!achadas.length || achadas.some(col => !col.length || col.some(c => !Object.hasOwn(CLASSES, c))))
+    throw new Error("Arquivo não reconhecido: esperado linhas como  c0: [fuse_5A, empty_slot]");
+  return achadas;
+}
+$("menos").onclick = () => { if (colunas.length > 1) { colunas.pop(); alterado = true; desenhar(); } };
+$("mais").onclick = () => { colunas.push(Array(colunas.at(-1).length).fill("empty_slot")); alterado = true; desenhar(); };
+$("abrir").onchange = async e => {
+  const arquivo = e.target.files[0];
+  if (!arquivo || (alterado && !confirm("Descartar as alterações não salvas?"))) return;
+  try {
+    colunas = deTexto(await arquivo.text());
+    $("nome").value = arquivo.name.replace(/(_classes)?\.ya?ml$/, "");
+    alterado = false; desenhar();
+  } catch (erro) { alert(erro.message); }
+  e.target.value = "";
+};
+$("salvar").onclick = () => {
+  const nome = $("nome").value.trim().replace(/[^A-Za-z0-9_-]+/g, "_") || "veiculo";
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([paraTexto()], { type: "text/yaml" }));
+  a.download = `${nome}.yaml`; a.click();
+  URL.revokeObjectURL(a.href);
+  alterado = false;
+};
+window.onbeforeunload = () => alterado || undefined;
+desenhar();
+</script>
+</body>
+</html>

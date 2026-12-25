@@ -1,0 +1,3111 @@
+=== repositorio.zip (47 arquivos)
+.gitignore
+2 - Dataset [YOLO]/labels fusiveis.txt
+README.md
+configs/.gitkeep
+configs/classes.txt
+configs/golden/box_a_classes.yaml
+configs/golden/box_a_golden.json
+configs/layouts/box_a_4col.yaml
+configs/layouts/box_b_2col.yaml
+configs/layouts/box_c_6col.yaml
+docs/.gitkeep
+docs/00-analise-inicial.md
+docs/01-dados-sinteticos.md
+docs/02-pre-rotulacao.md
+docs/03-treino-e-ajuste-fino.md
+docs/img/amostras_sinteticas.jpg
+docs/img/editor_quadro.png
+docs/img/laudo_aprovado.jpg
+docs/img/laudo_exemplo.jpg
+docs/img/padrao_golden.jpg
+docs/img/prerotulacao_16_fotos.jpg
+docs/img/recortes_fusiveis.jpg
+docs/img/troca_digital.jpg
+models/.gitkeep
+models/best.pt
+notebooks/.gitkeep
+notebooks/treino_kaggle.ipynb
+outputs/.gitkeep
+requirements.txt
+src/fusecheck/.gitkeep
+src/fusecheck/baixar_modelo.py
+src/fusecheck/bot_telegram.py
+src/fusecheck/build_dataset.py
+src/fusecheck/extract_crops.py
+src/fusecheck/golden_grid.py
+src/fusecheck/imgio.py
+src/fusecheck/laudo.py
+src/fusecheck/pack_kaggle.py
+src/fusecheck/prelabel.py
+src/fusecheck/prep_box_photos.py
+src/fusecheck/propagate_labels.py
+src/fusecheck/swap_augment.py
+src/fusecheck/synth_box.py
+src/fusecheck/test_baixar.py
+src/fusecheck/test_bot.py
+src/fusecheck/test_laudo.py
+tools/editor_quadro.html
+
+=== demais.zip (3060 arquivos)
+0 - Documentos/Estrutura das imagens - Reconhecimento de fusíveis.xlsx
+0 - Documentos/Montagem dataset.pptx
+0 - Documentos/Validando a cor dos fusíveis.pptx
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fisivel_misto/Fusivel_MISTO1.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fisivel_misto/Fusivel_MISTO2.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fisivel_misto/Fusivel_MISTO3.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fisivel_misto/Fusivel_MISTO4.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fisivel_misto/Fusivel_MISTO5.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_10A/Fusivel_10A_FundoBranco.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_10A/Fusivel_10A_FundoPreto.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_10A/Fusivel_10A_SemFundo.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_15A/Fusivel_15A_FundoBranco.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_15A/Fusivel_15A_FundoPreto.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_15A/Fusivel_15A_SemFundo.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_20A/Fusivel_20A_FundoBranco.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_20A/Fusivel_20A_FundoPreto.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_20A/Fusivel_20A_SemFundo.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_25A/Fusivel_25A_FundoBranco.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_25A/Fusivel_25A_FundoPreto.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_25A/Fusivel_25A_SemFundo.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_30A/Fusivel_30A_FundoBranco.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_30A/Fusivel_30A_FundoPreto.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_30A/Fusivel_30A_SemFundo.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_5A/Fusivel_5A_FundoBranco.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_5A/Fusivel_5A_FundoPreto.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_5A/Fusivel_5A_SemFundo.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_7,5A/Fusivel_7,5A_FundoBranco.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_7,5A/Fusivel_7,5A_FundoPreto.MOV
+1 - Arquivos para ciração do dataset/1 - Vídeos/Fusivel_7,5A/Fusivel_7,5A_SemFundo.MOV
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_10A_FundoBranco.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_10A_FundoPreto.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_10A_SemFundo.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_10A_SemFundo1.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_15A_FundoBranco.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_15A_FundoPreto.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_15A_SemFundo.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_15A_SemFundo1.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_20A_FundoBranco.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_20A_FundoPreto.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_20A_SemFundo.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_20A_SemFundo1.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_25A_FundoBranco.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_25A_FundoPreto.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_25A_SemFundo.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_25A_SemFundo1.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_30A_FundoBranco.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_30A_FundoPreto.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_30A_SemFundo.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_30A_SemFundo1.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_5A_FundoBranco.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_5A_FundoPreto.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_5A_SemFundo.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_5A_SemFundo1.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_7,5A_FundoBranco.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_7,5A_FundoPreto.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_7,5A_SemFundo.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_7,5A_SemFundo1.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_MISTO_FundoBranco1.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_MISTO_FundoBranco2.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_MISTO_FundoBranco3.jpg
+1 - Arquivos para ciração do dataset/2 - Imagens [Referência]/Fusivel_MISTO_FundoBranco4.jpg
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2484.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2485.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2486.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2487.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2488.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2489.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2490.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2491.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2492.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2493.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2494.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2495.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2496.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2497.MOV
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2498.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2499.DNG
+1 - Arquivos para ciração do dataset/3 - Fotos para identificar e comparar/IMG_2500.DNG
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0035.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0048.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0064.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0068.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0075.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0082.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0133.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0134.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0150.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0169.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0172.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0182.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0207.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0228.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0237.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0250.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0251.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0275.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0297.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0314.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0325.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0333.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0337.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0344.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0373.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0413.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0419.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0452.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0456.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0479.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0492.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0523.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0540.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0563.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0580.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0585.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0600.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0609.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0611.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0633.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0641.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0667.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0668.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0686.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0691.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0710.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0715.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0761.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0771.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0773.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0795.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0819.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0843.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0851.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0852.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0887.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0915.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0924.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0928.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0955.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0962.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0974.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_0992.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1014.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1091.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1100.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1104.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1105.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1107.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1114.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1124.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1130.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1194.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1198.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1205.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1207.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1213.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1222.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1247.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1253.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1257.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1272.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1279.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1288.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1313.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1337.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1345.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1423.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1432.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1466.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1478.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1485.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1486.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1488.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1501.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1507.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1538.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1545.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1548.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1553.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1596.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1625.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1633.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1639.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1666.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1741.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1761.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1830.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1838.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1842.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1868.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1903.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1921.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1927.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1932.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1934.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1991.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_1994.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2005.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2010.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2074.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2082.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2091.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2097.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2112.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2180.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2185.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2186.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2197.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2250.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2258.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2261.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2267.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2302.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2367.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2398.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2412.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2431.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2438.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2461.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2470.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2483.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2498.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2542.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2554.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2585.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2586.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2608.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2634.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2643.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2683.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2711.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2715.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2722.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2748.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2759.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2792.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2805.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2837.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2843.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2849.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2853.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2861.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2871.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2878.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2883.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2923.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2924.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2936.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2937.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2942.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2953.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2981.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_2982.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3018.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3033.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3034.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3036.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3072.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3089.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3111.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3154.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3158.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3162.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3186.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3188.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3192.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3212.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3221.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3224.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3239.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3286.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3290.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3294.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3307.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3338.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3382.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3399.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3400.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3412.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3427.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3436.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3450.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3460.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3466.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3486.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3489.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3508.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3531.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3543.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3554.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3556.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3567.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3571.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3576.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3614.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3616.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3641.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3651.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3655.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3664.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3681.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3683.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3684.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3720.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3723.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3726.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3768.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3817.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3826.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3839.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3842.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3849.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3876.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3891.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3905.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3944.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_3968.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4003.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4005.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4026.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4055.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4105.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4124.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4216.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4225.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4239.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4265.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4299.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4308.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4311.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4313.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4320.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4327.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4333.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4335.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4336.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4349.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4353.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4366.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4415.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4428.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4438.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4446.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4476.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4488.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4531.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4532.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4544.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4547.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4576.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4603.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4610.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4630.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4720.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4730.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4735.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4788.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4797.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4813.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4823.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4842.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4850.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4868.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4880.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4905.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4906.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4924.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4944.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4954.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4957.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4987.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_4988.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_5004.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_5008.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_5019.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_5032.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_5046.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_5048.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_10A_5133.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0000.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0006.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0008.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0023.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0028.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0038.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0065.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0068.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0069.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0073.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0081.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0098.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0105.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0113.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0121.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0123.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0139.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0146.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0152.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0153.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0160.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0191.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0271.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0273.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0283.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0310.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0328.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0350.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0364.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0388.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0395.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0399.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0404.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0413.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0424.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0457.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0472.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0483.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0496.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0514.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0566.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0577.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0581.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0637.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0656.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0681.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0728.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0730.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0739.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0754.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0762.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0771.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0780.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0822.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0849.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0898.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0906.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0920.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0951.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0968.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_0988.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1021.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1030.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1036.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1050.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1058.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1071.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1093.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1133.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1146.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1163.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1170.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1173.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1179.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1184.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1222.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1223.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1229.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1235.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1264.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1289.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1290.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1332.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1380.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1390.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1416.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1436.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1502.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1511.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1573.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1583.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1602.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1615.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1618.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1656.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1724.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1738.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1745.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1746.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1754.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1775.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1798.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1803.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1871.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1875.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1880.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1891.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1906.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1919.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1922.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1928.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1938.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1956.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1970.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_1985.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2008.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2019.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2098.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2101.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2110.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2117.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2126.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2144.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2185.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2201.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2225.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2228.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2290.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2299.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2303.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2305.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2317.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2333.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2336.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2373.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2420.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2469.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2501.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2514.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2516.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2523.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2547.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2570.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2601.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2624.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2628.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2659.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2662.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2715.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2764.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2765.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2804.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2823.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2831.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2835.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2845.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2864.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2881.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2889.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2911.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2918.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2935.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2946.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2958.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_2970.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3009.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3027.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3036.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3046.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3067.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3095.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3098.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3175.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3179.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3189.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3194.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3197.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3210.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3213.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3220.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3221.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3256.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3259.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3261.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3278.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3301.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3320.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3349.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3350.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3354.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3365.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3378.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3401.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3419.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3439.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3440.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3447.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3452.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3496.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3505.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3510.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3530.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3551.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3561.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3563.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3584.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3586.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3619.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3627.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3660.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3673.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3678.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3691.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3708.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3740.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3777.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3820.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3828.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3831.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3882.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3916.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3937.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3953.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3965.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_3998.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4046.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4057.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4063.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4067.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4072.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4095.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4110.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4111.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4135.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4144.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4164.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4190.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4198.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4206.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4219.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4220.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4230.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4243.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4279.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4281.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4284.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4287.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4306.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4317.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4321.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4335.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4349.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4353.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4408.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4448.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4450.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4462.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4511.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4535.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4551.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4601.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4626.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4641.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4654.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4657.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4699.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4712.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4714.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4748.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4775.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4788.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4792.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4804.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4809.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4836.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4837.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4857.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4871.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4878.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4901.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4904.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4919.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4925.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4930.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4937.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4948.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4955.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4957.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_4965.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5070.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5107.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5124.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5134.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5156.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5160.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5169.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5176.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5201.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5208.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_15A_5228.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0008.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0022.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0043.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0050.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0059.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0084.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0088.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0104.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0128.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0132.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0134.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0141.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0160.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0162.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0164.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0172.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0221.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0240.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0249.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0254.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0273.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0291.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0310.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0345.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0379.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0390.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0397.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0402.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0415.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0441.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0442.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0487.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0500.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0505.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0529.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0554.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0558.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0570.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0576.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0606.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0621.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0670.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0701.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0703.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0714.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0721.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0736.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0744.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0775.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0779.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0835.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0841.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0869.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0910.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0927.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0981.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_0985.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1006.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1018.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1028.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1048.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1064.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1075.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1090.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1122.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1131.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1164.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1178.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1183.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1192.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1208.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1219.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1230.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1249.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1263.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1299.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1311.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1339.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1342.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1345.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1351.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1403.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1439.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1441.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1499.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1501.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1518.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1537.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1542.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1545.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1576.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1594.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1605.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1668.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1678.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1692.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1701.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1707.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1754.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1775.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1780.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1794.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1798.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1809.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1822.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1843.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1878.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1899.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1901.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1905.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1916.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1942.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_1981.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2002.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2003.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2007.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2038.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2060.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2074.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2097.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2121.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2138.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2170.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2196.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2200.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2213.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2219.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2237.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2243.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2253.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2258.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2260.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2262.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2279.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2282.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2320.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2366.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2369.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2388.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2389.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2397.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2407.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2431.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2433.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2467.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2492.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2499.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2505.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2514.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2530.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2548.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2576.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2585.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2655.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2657.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2666.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2680.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2695.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2698.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2705.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2737.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2745.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2757.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2765.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2817.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2818.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2821.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2829.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2835.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2887.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2907.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2921.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2923.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2932.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2942.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2958.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_2970.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3013.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3022.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3029.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3031.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3038.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3046.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3060.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3076.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3081.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3105.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3132.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3141.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3173.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3214.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3234.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3263.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3268.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3289.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3392.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3404.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3405.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3406.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3407.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3414.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3431.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3451.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3473.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3499.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3502.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3510.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3567.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3625.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3651.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3683.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3685.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3702.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3705.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3745.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3746.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3757.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3762.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3770.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3829.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3830.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3851.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3859.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3865.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3877.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3898.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3928.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3936.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_3976.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4001.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4061.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4062.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4064.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4099.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4152.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4195.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4196.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4209.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4214.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4225.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4230.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4241.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4264.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4282.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4293.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4310.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4311.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4314.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4318.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4339.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4341.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4345.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4360.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4386.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4397.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4411.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4423.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4424.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4426.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4442.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4485.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4487.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4515.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4531.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4562.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4563.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4583.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4591.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4623.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4626.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4634.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4646.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4651.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4676.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4694.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4711.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4716.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4752.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4758.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4764.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4785.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4801.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4847.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4848.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4889.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4933.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_4939.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5014.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5041.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5051.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5053.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5094.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5142.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5144.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5160.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5167.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5190.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5204.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5224.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_20A_5236.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0002.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0016.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0036.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0046.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0051.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0062.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0069.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0077.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0084.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0153.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0157.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0212.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0214.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0239.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0250.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0269.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0270.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0280.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0295.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0339.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0349.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0377.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0381.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0416.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0419.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0420.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0461.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0467.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0517.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0525.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0531.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0539.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0553.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0609.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0612.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0622.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0626.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0654.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0665.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0678.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0725.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0726.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0745.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0748.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0752.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0801.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0811.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0818.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0839.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0850.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0890.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0894.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0941.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0947.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0971.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0993.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_0999.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1001.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1048.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1058.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1064.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1071.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1128.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1151.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1167.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1169.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1185.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1202.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1205.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1218.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1290.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1301.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1311.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1321.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1349.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1366.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1369.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1398.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1401.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1422.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1446.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1457.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1463.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1468.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1473.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1499.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1501.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1545.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1548.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1570.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1577.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1580.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1585.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1587.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1644.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1690.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1745.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1758.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1782.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1799.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1805.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1810.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1815.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1820.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1821.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1835.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1870.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1877.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1879.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1884.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1890.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1946.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1962.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_1976.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2001.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2019.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2024.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2047.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2056.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2071.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2101.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2160.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2212.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2235.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2277.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2305.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2350.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2391.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2396.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2402.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2404.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2407.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2415.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2416.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2457.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2477.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2501.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2546.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2556.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2584.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2592.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2596.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2603.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2618.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2646.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2659.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2660.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2675.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2724.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2730.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2748.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2758.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2772.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2781.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2804.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2811.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2813.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2832.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2846.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2880.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2890.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2891.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2899.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2931.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2946.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_2952.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3012.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3024.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3034.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3068.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3093.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3130.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3147.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3151.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3168.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3193.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3251.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3257.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3268.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3275.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3276.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3297.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3307.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3314.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3315.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3325.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3333.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3340.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3344.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3364.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3371.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3398.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3435.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3442.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3453.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3461.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3493.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3503.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3535.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3536.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3539.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3590.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3600.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3618.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3641.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3645.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3671.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3679.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3722.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3738.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3803.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3810.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3828.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3842.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3860.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3862.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3892.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3908.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3917.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3976.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3977.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3988.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_3992.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4008.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4010.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4018.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4025.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4029.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4030.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4049.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4050.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4059.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4061.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4063.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4068.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4080.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4090.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4096.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4116.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4127.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4160.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4173.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4208.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4240.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4255.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4259.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4281.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4304.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4311.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4330.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4355.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4365.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4376.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4417.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4424.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4429.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4433.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4438.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4451.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4455.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4539.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4543.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4550.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4593.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4610.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4655.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4671.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4695.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4732.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4750.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4815.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4883.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4916.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4928.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4974.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_4983.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5009.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5021.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5026.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5048.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5055.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5077.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5079.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5089.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5090.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5112.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5126.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5136.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5142.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5156.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5234.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5253.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5258.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5271.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5275.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5292.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5296.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5323.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5328.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_25A_5335.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0032.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0050.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0051.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0068.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0091.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0137.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0155.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0165.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0166.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0203.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0208.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0232.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0265.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0311.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0316.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0317.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0318.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0354.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0408.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0416.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0434.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0455.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0460.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0476.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0489.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0531.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0535.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0558.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0562.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0572.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0624.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0642.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0686.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0715.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0756.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0768.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0769.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0786.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0796.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0820.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0826.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0838.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0894.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0896.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0947.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0951.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0997.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_0999.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1007.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1021.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1030.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1053.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1073.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1132.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1135.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1138.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1179.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1194.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1205.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1237.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1258.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1269.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1275.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1276.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1287.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1293.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1294.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1299.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1356.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1397.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1410.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1411.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1437.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1451.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1464.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1473.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1498.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1519.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1521.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1527.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1535.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1562.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1575.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1603.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1676.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1703.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1754.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1792.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1796.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1801.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1815.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1840.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1856.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1886.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1893.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1903.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1908.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1933.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1956.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1986.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_1987.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2005.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2010.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2040.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2057.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2058.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2073.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2097.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2117.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2128.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2166.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2189.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2231.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2250.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2252.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2254.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2265.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2281.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2288.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2292.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2324.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2333.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2345.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2364.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2375.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2395.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2410.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2445.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2494.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2507.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2520.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2524.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2526.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2623.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2635.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2663.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2703.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2705.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2727.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2746.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2754.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2765.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2794.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2825.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2872.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2873.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2904.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2909.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2911.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_2978.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3007.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3013.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3027.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3041.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3052.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3056.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3105.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3109.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3132.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3154.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3187.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3197.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3212.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3224.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3241.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3272.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3287.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3314.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3321.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3322.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3371.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3406.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3413.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3418.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3440.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3454.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3484.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3491.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3492.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3537.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3540.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3545.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3548.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3551.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3576.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3601.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3603.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3613.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3614.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3648.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3650.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3654.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3676.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3680.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3696.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3698.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3701.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3714.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3716.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3749.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3751.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3758.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3830.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3838.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3848.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3867.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3886.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3905.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3920.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3942.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3943.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3946.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3950.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_3991.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4041.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4054.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4072.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4119.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4120.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4135.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4152.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4163.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4177.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4197.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4203.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4233.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4242.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4260.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4277.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4280.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4284.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4301.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4312.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4315.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4332.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4378.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4395.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4400.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4412.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4414.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4415.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4448.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4450.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4522.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4541.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4555.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4567.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4568.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4583.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4585.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4596.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4625.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4637.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4656.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4660.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4675.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4686.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4752.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4759.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4771.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4774.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4804.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4805.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4811.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4814.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4816.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4829.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4865.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4887.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4888.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4903.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4921.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4942.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4949.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4953.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4971.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_4979.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5000.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5002.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5007.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5036.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5045.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5046.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5047.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5079.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5083.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5108.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5109.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5145.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5175.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5178.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5179.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5190.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5191.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5195.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5205.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5229.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5230.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5292.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_30A_5304.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0007.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0022.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0033.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0044.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0052.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0085.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0119.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0125.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0172.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0173.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0185.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0195.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0231.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0234.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0247.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0273.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0274.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0287.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0298.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0321.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0336.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0356.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0371.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0392.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0394.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0395.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0409.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0426.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0459.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0467.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0468.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0473.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0507.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0539.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0550.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0552.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0565.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0573.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0617.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0664.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0665.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0690.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0703.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0819.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0845.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0856.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0868.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0900.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0901.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0915.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0958.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0960.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0983.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0985.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_0990.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1016.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1033.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1064.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1067.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1069.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1075.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1091.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1092.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1143.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1183.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1191.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1199.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1220.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1221.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1239.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1244.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1257.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1263.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1294.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1300.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1301.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1313.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1333.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1336.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1388.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1392.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1395.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1415.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1417.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1425.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1427.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1428.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1466.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1471.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1518.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1519.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1525.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1541.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1593.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1611.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1612.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1616.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1642.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1657.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1687.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1693.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1720.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1775.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1817.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1868.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1896.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1902.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1920.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1927.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1955.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_1961.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2016.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2020.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2048.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2056.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2060.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2070.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2093.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2101.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2115.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2137.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2163.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2177.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2205.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2243.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2253.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2281.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2314.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2326.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2344.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2376.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2409.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2425.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2426.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2441.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2472.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2485.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2499.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2569.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2574.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2581.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2582.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2583.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2591.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2631.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2633.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2671.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2713.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2719.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2737.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2765.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2788.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2800.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2817.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2843.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2850.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2873.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2899.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2915.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2930.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_2933.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3027.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3046.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3052.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3057.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3079.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3105.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3115.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3141.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3149.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3151.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3162.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3184.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3205.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3223.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3228.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3233.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3242.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3247.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3263.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3265.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3267.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3287.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3298.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3311.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3348.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3354.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3355.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3358.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3362.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3370.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3373.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3380.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3414.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3417.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3433.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3457.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3478.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3515.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3522.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3523.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3557.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3588.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3606.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3620.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3627.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3646.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3660.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3666.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3667.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3691.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3723.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3729.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3752.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3756.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3775.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3791.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3806.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3826.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3845.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3850.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3861.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3876.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3888.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3902.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3910.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3929.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3930.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3952.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3972.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3986.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_3994.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4031.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4034.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4059.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4064.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4073.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4086.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4104.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4141.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4183.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4190.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4194.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4195.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4223.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4230.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4274.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4291.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4343.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4379.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4387.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4388.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4424.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4433.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4449.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4504.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4515.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4526.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4575.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4587.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4597.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4598.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4607.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4618.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4626.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4627.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4649.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4684.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4698.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4706.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4708.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4719.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4721.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4723.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4764.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4798.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4810.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4822.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4867.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4912.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4913.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4915.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4922.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4929.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4941.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4942.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4957.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4972.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4984.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_4994.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5007.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5018.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5021.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5056.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5098.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5130.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5140.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5157.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5178.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_5A_5194.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0025.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0037.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0043.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0056.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0070.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0073.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0075.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0089.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0116.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0138.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0185.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0214.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0215.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0226.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0241.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0260.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0327.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0337.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0338.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0351.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0361.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0362.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0378.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0379.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0402.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0447.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0487.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0526.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0534.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0543.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0548.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0605.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0613.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0627.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0646.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0662.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0666.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0691.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0738.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0743.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0756.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0758.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0763.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0810.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0842.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0844.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0872.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0932.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0937.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0957.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0965.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0972.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0977.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_0985.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1017.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1025.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1031.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1038.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1073.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1087.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1093.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1102.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1131.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1133.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1134.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1143.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1151.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1164.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1173.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1176.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1186.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1193.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1209.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1210.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1217.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1219.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1244.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1265.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1273.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1291.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1299.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1304.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1311.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1320.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1322.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1338.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1340.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1343.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1370.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1374.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1445.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1454.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1470.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1483.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1490.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1499.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1508.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1515.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1517.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1519.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1533.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1560.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1569.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1577.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1588.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1634.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1639.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1668.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1680.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1718.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1723.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1727.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1746.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1763.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1806.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1812.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1865.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1900.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1903.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1913.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1929.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1933.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1936.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1941.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1973.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_1977.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2015.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2038.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2048.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2087.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2170.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2182.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2187.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2190.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2217.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2218.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2229.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2244.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2273.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2277.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2288.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2290.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2308.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2320.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2323.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2324.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2357.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2376.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2381.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2400.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2422.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2446.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2463.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2468.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2522.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2536.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2548.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2555.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2577.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2617.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2620.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2626.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2643.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2655.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2667.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2718.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2736.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2747.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2761.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2763.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2803.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2809.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2812.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2865.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2867.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2889.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2918.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2937.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2955.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2969.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_2999.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3015.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3059.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3084.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3096.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3112.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3118.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3133.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3152.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3153.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3191.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3237.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3247.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3251.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3283.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3335.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3369.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3375.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3398.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3436.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3469.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3490.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3503.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3512.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3544.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3559.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3579.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3600.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3602.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3627.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3633.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3658.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3674.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3683.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3687.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3692.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3704.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3765.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3803.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3813.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3855.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3882.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3884.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3903.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3931.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_3978.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4013.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4027.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4075.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4100.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4154.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4180.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4199.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4208.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4231.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4252.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4260.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4278.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4305.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4323.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4359.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4383.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4401.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4427.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4445.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4450.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4465.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4520.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4558.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4560.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4578.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4640.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4676.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4691.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4721.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4722.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4737.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4742.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4745.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4754.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4773.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4790.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4793.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4853.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4868.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4884.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4903.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4908.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4916.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4930.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4933.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4950.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4954.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4970.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_4973.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5017.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5024.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5026.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5052.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5054.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5088.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5161.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5185.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5192.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5196.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5214.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5215.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5232.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5241.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5242.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5309.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5310.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5365.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5369.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5399.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5407.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5426.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5438.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5456.png
+2 - Dataset [YOLO]/Dataset_para_YOLO/Fusivel_7,5A_5477.png
+Verificador de fusiveis com YOLO/.git/COMMIT_EDITMSG
+Verificador de fusiveis com YOLO/.git/HEAD
+Verificador de fusiveis com YOLO/.git/config
+Verificador de fusiveis com YOLO/.git/description
+Verificador de fusiveis com YOLO/.git/hooks/applypatch-msg.sample
+Verificador de fusiveis com YOLO/.git/hooks/commit-msg.sample
+Verificador de fusiveis com YOLO/.git/hooks/fsmonitor-watchman.sample
+Verificador de fusiveis com YOLO/.git/hooks/post-update.sample
+Verificador de fusiveis com YOLO/.git/hooks/pre-applypatch.sample
+Verificador de fusiveis com YOLO/.git/hooks/pre-commit.sample
+Verificador de fusiveis com YOLO/.git/hooks/pre-merge-commit.sample
+Verificador de fusiveis com YOLO/.git/hooks/pre-push.sample
+Verificador de fusiveis com YOLO/.git/hooks/pre-rebase.sample
+Verificador de fusiveis com YOLO/.git/hooks/pre-receive.sample
+Verificador de fusiveis com YOLO/.git/hooks/prepare-commit-msg.sample
+Verificador de fusiveis com YOLO/.git/hooks/push-to-checkout.sample
+Verificador de fusiveis com YOLO/.git/hooks/sendemail-validate.sample
+Verificador de fusiveis com YOLO/.git/hooks/update.sample
+Verificador de fusiveis com YOLO/.git/index
+Verificador de fusiveis com YOLO/.git/info/exclude
+Verificador de fusiveis com YOLO/.git/logs/HEAD
+Verificador de fusiveis com YOLO/.git/logs/refs/heads/main
+Verificador de fusiveis com YOLO/.git/objects/46/22b5f66f9958f2607aef54967f9988b5bb126e
+Verificador de fusiveis com YOLO/.git/objects/d4/af5e292ca3e580a2e7b572925740ae0ec059b3
+Verificador de fusiveis com YOLO/.git/objects/dc/d81d2898a1ada230f6fa595f6675121f37cb4c
+Verificador de fusiveis com YOLO/.git/objects/df/e0770424b2a19faf507a501ebfc23be8f54e7b
+Verificador de fusiveis com YOLO/.git/refs/heads/main
+Verificador de fusiveis com YOLO/.gitattributes
+Verificador de fusiveis com YOLO/LICENSE
+data/box_raw/.gitkeep
+data/box_raw/IMG_2484.jpg
+data/box_raw/IMG_2485.jpg
+data/box_raw/IMG_2486.jpg
+data/box_raw/IMG_2487.jpg
+data/box_raw/IMG_2488.jpg
+data/box_raw/IMG_2489.jpg
+data/box_raw/IMG_2490.jpg
+data/box_raw/IMG_2491.jpg
+data/box_raw/IMG_2492.jpg
+data/box_raw/IMG_2493.jpg
+data/box_raw/IMG_2494.jpg
+data/box_raw/IMG_2495.jpg
+data/box_raw/IMG_2496.jpg
+data/box_raw/IMG_2498.jpg
+data/box_raw/IMG_2499.jpg
+data/box_raw/IMG_2500.jpg
+data/box_yolo/.gitkeep
+data/box_yolo/data.yaml
+data/box_yolo/images/all/IMG_2484.jpg
+data/box_yolo/images/all/IMG_2485.jpg
+data/box_yolo/images/all/IMG_2486.jpg
+data/box_yolo/images/all/IMG_2487.jpg
+data/box_yolo/images/all/IMG_2488.jpg
+data/box_yolo/images/all/IMG_2489.jpg
+data/box_yolo/images/all/IMG_2490.jpg
+data/box_yolo/images/all/IMG_2491.jpg
+data/box_yolo/images/all/IMG_2492.jpg
+data/box_yolo/images/all/IMG_2493.jpg
+data/box_yolo/images/all/IMG_2494.jpg
+data/box_yolo/images/all/IMG_2495.jpg
+data/box_yolo/images/all/IMG_2496.jpg
+data/box_yolo/images/all/IMG_2498.jpg
+data/box_yolo/images/all/IMG_2499.jpg
+data/box_yolo/images/all/IMG_2500.jpg
+data/box_yolo/labels/all/IMG_2484.txt
+data/box_yolo/labels/all/IMG_2485.txt
+data/box_yolo/labels/all/IMG_2486.txt
+data/box_yolo/labels/all/IMG_2487.txt
+data/box_yolo/labels/all/IMG_2488.txt
+data/box_yolo/labels/all/IMG_2489.txt
+data/box_yolo/labels/all/IMG_2490.txt
+data/box_yolo/labels/all/IMG_2491.txt
+data/box_yolo/labels/all/IMG_2492.txt
+data/box_yolo/labels/all/IMG_2493.txt
+data/box_yolo/labels/all/IMG_2494.txt
+data/box_yolo/labels/all/IMG_2495.txt
+data/box_yolo/labels/all/IMG_2496.txt
+data/box_yolo/labels/all/IMG_2498.txt
+data/box_yolo/labels/all/IMG_2499.txt
+data/box_yolo/labels/all/IMG_2500.txt
+data/box_yolo/report.json
+data/box_yolo/review/IMG_2484.jpg
+data/box_yolo/review/IMG_2485.jpg
+data/box_yolo/review/IMG_2486.jpg
+data/box_yolo/review/IMG_2487.jpg
+data/box_yolo/review/IMG_2488.jpg
+data/box_yolo/review/IMG_2489.jpg
+data/box_yolo/review/IMG_2490.jpg
+data/box_yolo/review/IMG_2491.jpg
+data/box_yolo/review/IMG_2492.jpg
+data/box_yolo/review/IMG_2493.jpg
+data/box_yolo/review/IMG_2494.jpg
+data/box_yolo/review/IMG_2495.jpg
+data/box_yolo/review/IMG_2496.jpg
+data/box_yolo/review/IMG_2498.jpg
+data/box_yolo/review/IMG_2499.jpg
+data/box_yolo/review/IMG_2500.jpg
+data/crops/fuse_10A/Fusivel_10A_FundoBranco.png
+data/crops/fuse_10A/Fusivel_10A_FundoPreto.png
+data/crops/fuse_15A/Fusivel_15A_FundoBranco.png
+data/crops/fuse_15A/Fusivel_15A_FundoPreto.png
+data/crops/fuse_20A/Fusivel_20A_FundoBranco.png
+data/crops/fuse_20A/Fusivel_20A_FundoPreto.png
+data/crops/fuse_25A/Fusivel_25A_FundoBranco.png
+data/crops/fuse_25A/Fusivel_25A_FundoPreto.png
+data/crops/fuse_30A/Fusivel_30A_FundoBranco.png
+data/crops/fuse_30A/Fusivel_30A_FundoPreto.png
+data/crops/fuse_5A/Fusivel_5A_FundoBranco.png
+data/crops/fuse_5A/Fusivel_5A_FundoPreto.png
+data/crops/fuse_7_5A/Fusivel_7,5A_FundoBranco.png
+data/crops/fuse_7_5A/Fusivel_7,5A_FundoPreto.png
+data/synth_v0/data.yaml
+data/synth_v0/images/train/train_0_00000.jpg
+data/synth_v0/images/train/train_0_00001.jpg
+data/synth_v0/images/train/train_0_00002.jpg
+data/synth_v0/images/train/train_0_00003.jpg
+data/synth_v0/images/train/train_0_00004.jpg
+data/synth_v0/images/train/train_0_00005.jpg
+data/synth_v0/images/train/train_0_00006.jpg
+data/synth_v0/images/train/train_0_00007.jpg
+data/synth_v0/images/train/train_0_00008.jpg
+data/synth_v0/images/train/train_0_00009.jpg
+data/synth_v0/images/train/train_0_00010.jpg
+data/synth_v0/images/train/train_0_00011.jpg
+data/synth_v0/images/train/train_0_00012.jpg
+data/synth_v0/images/train/train_0_00013.jpg
+data/synth_v0/images/train/train_0_00014.jpg
+data/synth_v0/images/train/train_0_00015.jpg
+data/synth_v0/images/train/train_0_00016.jpg
+data/synth_v0/images/train/train_0_00017.jpg
+data/synth_v0/images/train/train_0_00018.jpg
+data/synth_v0/images/train/train_0_00019.jpg
+data/synth_v0/images/train/train_0_00020.jpg
+data/synth_v0/images/train/train_0_00021.jpg
+data/synth_v0/images/train/train_0_00022.jpg
+data/synth_v0/images/train/train_0_00023.jpg
+data/synth_v0/labels/train/train_0_00000.txt
+data/synth_v0/labels/train/train_0_00001.txt
+data/synth_v0/labels/train/train_0_00002.txt
+data/synth_v0/labels/train/train_0_00003.txt
+data/synth_v0/labels/train/train_0_00004.txt
+data/synth_v0/labels/train/train_0_00005.txt
+data/synth_v0/labels/train/train_0_00006.txt
+data/synth_v0/labels/train/train_0_00007.txt
+data/synth_v0/labels/train/train_0_00008.txt
+data/synth_v0/labels/train/train_0_00009.txt
+data/synth_v0/labels/train/train_0_00010.txt
+data/synth_v0/labels/train/train_0_00011.txt
+data/synth_v0/labels/train/train_0_00012.txt
+data/synth_v0/labels/train/train_0_00013.txt
+data/synth_v0/labels/train/train_0_00014.txt
+data/synth_v0/labels/train/train_0_00015.txt
+data/synth_v0/labels/train/train_0_00016.txt
+data/synth_v0/labels/train/train_0_00017.txt
+data/synth_v0/labels/train/train_0_00018.txt
+data/synth_v0/labels/train/train_0_00019.txt
+data/synth_v0/labels/train/train_0_00020.txt
+data/synth_v0/labels/train/train_0_00021.txt
+data/synth_v0/labels/train/train_0_00022.txt
+data/synth_v0/labels/train/train_0_00023.txt
+data/synth_v0/manifest_train.jsonl
+models/best/.data/serialization_id
+models/best/.format_version
+models/best/.storage_alignment
+models/best/byteorder
+models/best/data.pkl
+models/best/data/0
+models/best/data/1
+models/best/data/10
+models/best/data/100
+models/best/data/101
+models/best/data/102
+models/best/data/103
+models/best/data/104
+models/best/data/105
+models/best/data/106
+models/best/data/107
+models/best/data/108
+models/best/data/109
+models/best/data/11
+models/best/data/110
+models/best/data/111
+models/best/data/112
+models/best/data/113
+models/best/data/114
+models/best/data/115
+models/best/data/116
+models/best/data/117
+models/best/data/118
+models/best/data/119
+models/best/data/12
+models/best/data/120
+models/best/data/121
+models/best/data/122
+models/best/data/123
+models/best/data/124
+models/best/data/125
+models/best/data/126
+models/best/data/127
+models/best/data/128
+models/best/data/129
+models/best/data/13
+models/best/data/130
+models/best/data/131
+models/best/data/132
+models/best/data/133
+models/best/data/134
+models/best/data/135
+models/best/data/136
+models/best/data/137
+models/best/data/138
+models/best/data/139
+models/best/data/14
+models/best/data/140
+models/best/data/141
+models/best/data/142
+models/best/data/143
+models/best/data/144
+models/best/data/145
+models/best/data/146
+models/best/data/147
+models/best/data/148
+models/best/data/149
+models/best/data/15
+models/best/data/150
+models/best/data/151
+models/best/data/152
+models/best/data/153
+models/best/data/154
+models/best/data/155
+models/best/data/156
+models/best/data/157
+models/best/data/158
+models/best/data/159
+models/best/data/16
+models/best/data/160
+models/best/data/161
+models/best/data/162
+models/best/data/163
+models/best/data/164
+models/best/data/165
+models/best/data/166
+models/best/data/167
+models/best/data/168
+models/best/data/169
+models/best/data/17
+models/best/data/170
+models/best/data/171
+models/best/data/172
+models/best/data/173
+models/best/data/174
+models/best/data/175
+models/best/data/176
+models/best/data/177
+models/best/data/178
+models/best/data/179
+models/best/data/18
+models/best/data/180
+models/best/data/181
+models/best/data/182
+models/best/data/183
+models/best/data/184
+models/best/data/185
+models/best/data/186
+models/best/data/187
+models/best/data/188
+models/best/data/189
+models/best/data/19
+models/best/data/190
+models/best/data/191
+models/best/data/192
+models/best/data/193
+models/best/data/194
+models/best/data/195
+models/best/data/196
+models/best/data/197
+models/best/data/198
+models/best/data/199
+models/best/data/2
+models/best/data/20
+models/best/data/200
+models/best/data/201
+models/best/data/202
+models/best/data/203
+models/best/data/204
+models/best/data/205
+models/best/data/206
+models/best/data/207
+models/best/data/208
+models/best/data/209
+models/best/data/21
+models/best/data/210
+models/best/data/211
+models/best/data/212
+models/best/data/213
+models/best/data/214
+models/best/data/215
+models/best/data/216
+models/best/data/217
+models/best/data/218
+models/best/data/219
+models/best/data/22
+models/best/data/220
+models/best/data/221
+models/best/data/222
+models/best/data/223
+models/best/data/224
+models/best/data/225
+models/best/data/226
+models/best/data/227
+models/best/data/228
+models/best/data/229
+models/best/data/23
+models/best/data/230
+models/best/data/231
+models/best/data/232
+models/best/data/233
+models/best/data/234
+models/best/data/235
+models/best/data/236
+models/best/data/237
+models/best/data/238
+models/best/data/239
+models/best/data/24
+models/best/data/240
+models/best/data/241
+models/best/data/242
+models/best/data/243
+models/best/data/244
+models/best/data/245
+models/best/data/246
+models/best/data/247
+models/best/data/248
+models/best/data/249
+models/best/data/25
+models/best/data/250
+models/best/data/251
+models/best/data/252
+models/best/data/253
+models/best/data/254
+models/best/data/255
+models/best/data/256
+models/best/data/257
+models/best/data/258
+models/best/data/259
+models/best/data/26
+models/best/data/260
+models/best/data/261
+models/best/data/262
+models/best/data/263
+models/best/data/264
+models/best/data/265
+models/best/data/266
+models/best/data/267
+models/best/data/268
+models/best/data/269
+models/best/data/27
+models/best/data/270
+models/best/data/271
+models/best/data/272
+models/best/data/273
+models/best/data/274
+models/best/data/275
+models/best/data/276
+models/best/data/277
+models/best/data/278
+models/best/data/279
+models/best/data/28
+models/best/data/280
+models/best/data/281
+models/best/data/282
+models/best/data/283
+models/best/data/284
+models/best/data/285
+models/best/data/286
+models/best/data/287
+models/best/data/288
+models/best/data/289
+models/best/data/29
+models/best/data/290
+models/best/data/291
+models/best/data/292
+models/best/data/293
+models/best/data/294
+models/best/data/295
+models/best/data/296
+models/best/data/297
+models/best/data/298
+models/best/data/299
+models/best/data/3
+models/best/data/30
+models/best/data/300
+models/best/data/301
+models/best/data/302
+models/best/data/303
+models/best/data/304
+models/best/data/305
+models/best/data/306
+models/best/data/307
+models/best/data/308
+models/best/data/309
+models/best/data/31
+models/best/data/310
+models/best/data/311
+models/best/data/312
+models/best/data/313
+models/best/data/314
+models/best/data/315
+models/best/data/316
+models/best/data/317
+models/best/data/318
+models/best/data/319
+models/best/data/32
+models/best/data/320
+models/best/data/321
+models/best/data/322
+models/best/data/323
+models/best/data/324
+models/best/data/325
+models/best/data/326
+models/best/data/327
+models/best/data/328
+models/best/data/329
+models/best/data/33
+models/best/data/330
+models/best/data/331
+models/best/data/332
+models/best/data/333
+models/best/data/334
+models/best/data/335
+models/best/data/336
+models/best/data/337
+models/best/data/338
+models/best/data/339
+models/best/data/34
+models/best/data/340
+models/best/data/341
+models/best/data/342
+models/best/data/343
+models/best/data/344
+models/best/data/345
+models/best/data/346
+models/best/data/347
+models/best/data/348
+models/best/data/349
+models/best/data/35
+models/best/data/350
+models/best/data/351
+models/best/data/352
+models/best/data/353
+models/best/data/354
+models/best/data/355
+models/best/data/356
+models/best/data/357
+models/best/data/358
+models/best/data/359
+models/best/data/36
+models/best/data/360
+models/best/data/361
+models/best/data/362
+models/best/data/363
+models/best/data/364
+models/best/data/365
+models/best/data/366
+models/best/data/367
+models/best/data/368
+models/best/data/369
+models/best/data/37
+models/best/data/370
+models/best/data/371
+models/best/data/372
+models/best/data/373
+models/best/data/374
+models/best/data/375
+models/best/data/376
+models/best/data/377
+models/best/data/378
+models/best/data/379
+models/best/data/38
+models/best/data/380
+models/best/data/381
+models/best/data/382
+models/best/data/383
+models/best/data/384
+models/best/data/385
+models/best/data/386
+models/best/data/387
+models/best/data/388
+models/best/data/389
+models/best/data/39
+models/best/data/390
+models/best/data/391
+models/best/data/392
+models/best/data/393
+models/best/data/394
+models/best/data/395
+models/best/data/396
+models/best/data/397
+models/best/data/398
+models/best/data/399
+models/best/data/4
+models/best/data/40
+models/best/data/400
+models/best/data/401
+models/best/data/402
+models/best/data/403
+models/best/data/404
+models/best/data/405
+models/best/data/406
+models/best/data/407
+models/best/data/408
+models/best/data/409
+models/best/data/41
+models/best/data/410
+models/best/data/411
+models/best/data/412
+models/best/data/413
+models/best/data/414
+models/best/data/415
+models/best/data/416
+models/best/data/417
+models/best/data/418
+models/best/data/419
+models/best/data/42
+models/best/data/420
+models/best/data/421
+models/best/data/422
+models/best/data/423
+models/best/data/424
+models/best/data/425
+models/best/data/426
+models/best/data/427
+models/best/data/428
+models/best/data/429
+models/best/data/43
+models/best/data/430
+models/best/data/431
+models/best/data/432
+models/best/data/433
+models/best/data/434
+models/best/data/435
+models/best/data/436
+models/best/data/437
+models/best/data/438
+models/best/data/439
+models/best/data/44
+models/best/data/440
+models/best/data/441
+models/best/data/442
+models/best/data/443
+models/best/data/444
+models/best/data/445
+models/best/data/446
+models/best/data/447
+models/best/data/448
+models/best/data/449
+models/best/data/45
+models/best/data/450
+models/best/data/451
+models/best/data/452
+models/best/data/453
+models/best/data/454
+models/best/data/455
+models/best/data/456
+models/best/data/457
+models/best/data/458
+models/best/data/459
+models/best/data/46
+models/best/data/460
+models/best/data/461
+models/best/data/462
+models/best/data/463
+models/best/data/464
+models/best/data/465
+models/best/data/466
+models/best/data/467
+models/best/data/468
+models/best/data/469
+models/best/data/47
+models/best/data/470
+models/best/data/471
+models/best/data/472
+models/best/data/473
+models/best/data/474
+models/best/data/475
+models/best/data/476
+models/best/data/477
+models/best/data/478
+models/best/data/479
+models/best/data/48
+models/best/data/480
+models/best/data/481
+models/best/data/482
+models/best/data/483
+models/best/data/484
+models/best/data/485
+models/best/data/486
+models/best/data/487
+models/best/data/488
+models/best/data/489
+models/best/data/49
+models/best/data/490
+models/best/data/491
+models/best/data/492
+models/best/data/493
+models/best/data/494
+models/best/data/495
+models/best/data/496
+models/best/data/497
+models/best/data/498
+models/best/data/499
+models/best/data/5
+models/best/data/50
+models/best/data/500
+models/best/data/501
+models/best/data/502
+models/best/data/503
+models/best/data/504
+models/best/data/505
+models/best/data/506
+models/best/data/507
+models/best/data/508
+models/best/data/509
+models/best/data/51
+models/best/data/510
+models/best/data/511
+models/best/data/512
+models/best/data/513
+models/best/data/514
+models/best/data/515
+models/best/data/516
+models/best/data/517
+models/best/data/518
+models/best/data/519
+models/best/data/52
+models/best/data/520
+models/best/data/521
+models/best/data/522
+models/best/data/523
+models/best/data/524
+models/best/data/525
+models/best/data/526
+models/best/data/527
+models/best/data/528
+models/best/data/529
+models/best/data/53
+models/best/data/530
+models/best/data/531
+models/best/data/532
+models/best/data/533
+models/best/data/534
+models/best/data/535
+models/best/data/536
+models/best/data/537
+models/best/data/538
+models/best/data/539
+models/best/data/54
+models/best/data/540
+models/best/data/541
+models/best/data/542
+models/best/data/543
+models/best/data/544
+models/best/data/545
+models/best/data/546
+models/best/data/547
+models/best/data/548
+models/best/data/549
+models/best/data/55
+models/best/data/550
+models/best/data/551
+models/best/data/552
+models/best/data/553
+models/best/data/554
+models/best/data/555
+models/best/data/556
+models/best/data/557
+models/best/data/558
+models/best/data/559
+models/best/data/56
+models/best/data/560
+models/best/data/561
+models/best/data/562
+models/best/data/563
+models/best/data/564
+models/best/data/565
+models/best/data/566
+models/best/data/567
+models/best/data/568
+models/best/data/569
+models/best/data/57
+models/best/data/570
+models/best/data/571
+models/best/data/572
+models/best/data/573
+models/best/data/574
+models/best/data/575
+models/best/data/576
+models/best/data/577
+models/best/data/578
+models/best/data/579
+models/best/data/58
+models/best/data/580
+models/best/data/581
+models/best/data/582
+models/best/data/583
+models/best/data/584
+models/best/data/585
+models/best/data/586
+models/best/data/587
+models/best/data/588
+models/best/data/589
+models/best/data/59
+models/best/data/590
+models/best/data/591
+models/best/data/592
+models/best/data/593
+models/best/data/594
+models/best/data/595
+models/best/data/596
+models/best/data/597
+models/best/data/598
+models/best/data/599
+models/best/data/6
+models/best/data/60
+models/best/data/600
+models/best/data/601
+models/best/data/602
+models/best/data/603
+models/best/data/604
+models/best/data/605
+models/best/data/606
+models/best/data/607
+models/best/data/608
+models/best/data/609
+models/best/data/61
+models/best/data/610
+models/best/data/611
+models/best/data/612
+models/best/data/613
+models/best/data/614
+models/best/data/615
+models/best/data/616
+models/best/data/617
+models/best/data/618
+models/best/data/619
+models/best/data/62
+models/best/data/620
+models/best/data/621
+models/best/data/622
+models/best/data/623
+models/best/data/624
+models/best/data/625
+models/best/data/626
+models/best/data/627
+models/best/data/628
+models/best/data/629
+models/best/data/63
+models/best/data/630
+models/best/data/631
+models/best/data/632
+models/best/data/633
+models/best/data/634
+models/best/data/635
+models/best/data/636
+models/best/data/637
+models/best/data/638
+models/best/data/639
+models/best/data/64
+models/best/data/640
+models/best/data/641
+models/best/data/642
+models/best/data/643
+models/best/data/644
+models/best/data/645
+models/best/data/646
+models/best/data/647
+models/best/data/648
+models/best/data/649
+models/best/data/65
+models/best/data/650
+models/best/data/651
+models/best/data/652
+models/best/data/653
+models/best/data/654
+models/best/data/655
+models/best/data/656
+models/best/data/657
+models/best/data/658
+models/best/data/659
+models/best/data/66
+models/best/data/660
+models/best/data/661
+models/best/data/662
+models/best/data/663
+models/best/data/664
+models/best/data/665
+models/best/data/666
+models/best/data/667
+models/best/data/668
+models/best/data/669
+models/best/data/67
+models/best/data/670
+models/best/data/671
+models/best/data/672
+models/best/data/673
+models/best/data/674
+models/best/data/675
+models/best/data/676
+models/best/data/677
+models/best/data/678
+models/best/data/679
+models/best/data/68
+models/best/data/680
+models/best/data/681
+models/best/data/682
+models/best/data/683
+models/best/data/684
+models/best/data/685
+models/best/data/686
+models/best/data/687
+models/best/data/688
+models/best/data/689
+models/best/data/69
+models/best/data/690
+models/best/data/691
+models/best/data/692
+models/best/data/693
+models/best/data/694
+models/best/data/695
+models/best/data/696
+models/best/data/697
+models/best/data/698
+models/best/data/699
+models/best/data/7
+models/best/data/70
+models/best/data/700
+models/best/data/701
+models/best/data/702
+models/best/data/703
+models/best/data/704
+models/best/data/705
+models/best/data/706
+models/best/data/707
+models/best/data/708
+models/best/data/709
+models/best/data/71
+models/best/data/710
+models/best/data/711
+models/best/data/72
+models/best/data/73
+models/best/data/74
+models/best/data/75
+models/best/data/76
+models/best/data/77
+models/best/data/78
+models/best/data/79
+models/best/data/8
+models/best/data/80
+models/best/data/81
+models/best/data/82
+models/best/data/83
+models/best/data/84
+models/best/data/85
+models/best/data/86
+models/best/data/87
+models/best/data/88
+models/best/data/89
+models/best/data/9
+models/best/data/90
+models/best/data/91
+models/best/data/92
+models/best/data/93
+models/best/data/94
+models/best/data/95
+models/best/data/96
+models/best/data/97
+models/best/data/98
+models/best/data/99
+models/best/version
+outputs/demo_aprovado.jpg
+outputs/demo_reprovado.jpg
+outputs/fusecheck_kaggle.zip
+

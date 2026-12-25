@@ -1,0 +1,11 @@
+# Layout de caixa de fusíveis. Cada tipo de veículo = um arquivo como este.
+# Unidades: pixels de um "plano" canônico (a caixa vista de frente, sem perspectiva).
+name: box_a_4col          # aproxima a caixa real das fotos (4 colunas, a 4ª quase vazia)
+seed: 1                   # fixa o "padrão correto" (golden) deste veículo
+columns: [22, 19, 18, 20] # nº de slots em cada coluna
+slot_w: 96
+slot_h: 36
+pitch_x: 130
+pitch_y: 44
+stagger: 0.15             # desalinhamento vertical aleatório entre colunas (fração do pitch_y)
+empty_prob: [0.02, 0.10, 0.05, 0.90]   # chance de slot vazio por coluna (golden)

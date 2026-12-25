@@ -1,0 +1,9 @@
+5A
+7,5A
+10A
+15A
+20A
+25A
+30A
+Frame
+Slot vazio

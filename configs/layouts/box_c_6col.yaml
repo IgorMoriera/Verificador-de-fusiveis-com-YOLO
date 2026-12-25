@@ -1,0 +1,9 @@
+name: box_c_6col          # caixa larga, 6 colunas curtas
+seed: 3
+columns: [10, 10, 10, 10, 10, 10]
+slot_w: 84
+slot_h: 34
+pitch_x: 112
+pitch_y: 42
+stagger: 0.25
+empty_prob: [0.0, 0.05, 0.10, 0.10, 0.30, 0.50]

@@ -1,0 +1,8 @@
+fuse_5A
+fuse_7_5A
+fuse_10A
+fuse_15A
+fuse_20A
+fuse_25A
+fuse_30A
+empty_slot
